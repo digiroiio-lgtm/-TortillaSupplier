@@ -8,6 +8,8 @@ export interface BlogSection {
   body: string;
   listItems?: string[];
   tableData?: BlogTableData;
+  /** One in-text link to an external guide, shown after the section content. */
+  externalLink?: { before: string; label: string; href: string; after: string };
 }
 
 export interface BlogPost {
@@ -539,7 +541,7 @@ const blogPosts: BlogPost[] = [
     metaDescription:
       'A practical guide for UK importers and distributors sourcing tortillas abroad: customs, cold chain, food safety certifications and supplier selection.',
     publishDate: '2026-03-31',
-    updatedDate: '2026-04-04',
+    updatedDate: '2026-12-29',
     readTime: 6,
     author: { name: 'Daniel Ortega', role: 'Export & International Trade Specialist' },
     reviewer: { name: 'Laura Mitchell', role: 'Food Manufacturing & Quality Specialist' },
@@ -563,6 +565,12 @@ const blogPosts: BlogPost[] = [
           'Allergen declaration and product specification sheet',
           'UK customs commodity code (typically 1905.90 for bakery products)',
         ],
+        externalLink: {
+          before: 'If this is your first UK shipment, ',
+          label: "LondraDepo's step-by-step UK import guide",
+          href: 'https://www.londradepo.com/en/blog/uk-importing-guide',
+          after: ' explains EORI numbers, customs declarations, duty and import VAT.',
+        },
       },
       {
         heading: 'Cold Chain and Storage Requirements',

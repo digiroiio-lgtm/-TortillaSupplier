@@ -228,6 +228,15 @@ export default async function BlogPostPage({ params }: PageProps) {
                     </table>
                   </div>
                 )}
+                {section.externalLink && (
+                  <p className="text-base text-gray-600 leading-relaxed mt-4">
+                    {section.externalLink.before}
+                    <a href={section.externalLink.href} className="text-[#2d7a3a] underline hover:no-underline">
+                      {section.externalLink.label}
+                    </a>
+                    {section.externalLink.after}
+                  </p>
+                )}
               </section>
             ))}
 
